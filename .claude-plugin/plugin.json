@@ -1,0 +1,19 @@
+{
+  "name": "vowlog",
+  "version": "0.1.0",
+  "description": "Rules you type in chat stay rules. Enforced on every tool call, kept through compaction, passed to subagents.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/vowlog",
+  "repository": "https://github.com/mturacode/vowlog",
+  "license": "MIT",
+  "keywords": [
+    "rules",
+    "guardrails",
+    "compaction",
+    "hooks",
+    "codex"
+  ]
+}

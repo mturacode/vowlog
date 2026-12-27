@@ -1,0 +1,38 @@
+{
+  "name": "vowlog",
+  "version": "0.1.0",
+  "description": "Rules you type in chat stay rules. Enforced on every tool call, kept through compaction, passed to subagents.",
+  "type": "module",
+  "bin": {
+    "vowlog": "bin/vowlog.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "skills",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "codex-plugin",
+    "rules",
+    "guardrails",
+    "compaction",
+    "hooks",
+    "codex"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/vowlog.git"
+  },
+  "license": "MIT"
+}

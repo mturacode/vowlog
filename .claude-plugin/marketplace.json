@@ -1,0 +1,15 @@
+{
+  "name": "vowlog",
+  "description": "Rules you type in chat stay rules. Enforced on every tool call, kept through compaction, passed to subagents.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "vowlog",
+      "source": "./",
+      "description": "Rules you type in chat stay rules. Enforced on every tool call, kept through compaction, passed to subagents."
+    }
+  ]
+}
